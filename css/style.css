@@ -48,3 +48,15 @@ body{
 .justify{
     text-align: justify;
 }
+
+.mentor-img-container{
+    height: 200px;
+}
+
+.card-shadow{
+    box-shadow: 7px 7px 7px gray;
+}
+
+.mentor-card{
+    width: 250px;
+}
