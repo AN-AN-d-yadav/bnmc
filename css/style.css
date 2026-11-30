@@ -24,3 +24,19 @@ body{
 .notice-border{
     border: 3px dotted rgb(156, 18, 18);
 }
+
+.line{
+    height: 1px;
+    width: 200px;
+    border: 0.8px solid gray;
+    position: relative;
+}
+
+.child-line{
+    height: 3px;
+    width: 100px;
+    background-color: green;
+    position: absolute;
+    bottom: -1.5px;
+    left: 25%;
+}
