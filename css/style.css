@@ -60,3 +60,16 @@ body{
 .mentor-card{
     width: 250px;
 }
+
+.principal-image{
+    height: 350px;
+    width: 350px;
+}
+
+.pbg-image{
+    background-image: url('../assets/images/9.jpg');
+}
+
+.pbg-color{
+    background-color: rgba(154, 30, 30, 0.765);
+}
