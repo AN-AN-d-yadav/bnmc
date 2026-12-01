@@ -73,3 +73,7 @@ body{
 .pbg-color{
     background-color: rgba(154, 30, 30, 0.765);
 }
+
+.swiper-img{
+    height: 150px;
+}
