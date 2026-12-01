@@ -68,6 +68,7 @@ body{
 
 .pbg-image{
     background-image: url('../assets/images/9.jpg');
+    background-attachment: fixed;
 }
 
 .pbg-color{
@@ -76,4 +77,8 @@ body{
 
 .swiper-img{
     height: 150px;
+}
+
+.outline{
+    outline: none;
 }
