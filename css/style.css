@@ -82,3 +82,18 @@ body{
 .outline{
     outline: none;
 }
+
+.stat-icon{
+    height:100px ;
+    width:100px ;
+    border: 1px solid rgb(184, 26, 26);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+}
+
+.num{
+    display: inline-block;
+   
+}
