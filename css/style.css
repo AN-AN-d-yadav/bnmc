@@ -97,3 +97,9 @@ body{
     display: inline-block;
    
 }
+
+.testimonial-img-container{
+    height: 150px;
+    width: 150px;
+    border-radius: 50%;
+}
